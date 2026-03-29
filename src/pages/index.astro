@@ -1,0 +1,274 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="방콕 여행 가이드 — 천사의 도시를 만나다">
+  <Nav />
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <span class="hero__tag">Thailand · Bangkok</span>
+      <h1 class="hero__title">
+        천 개의 미소가<br />기다리는 도시, <em>방콕</em>
+      </h1>
+      <p class="hero__subtitle">
+        황금빛 첨탑 아래, 향신료 연기 피어오르는 골목 어딘가에<br />
+        아직 당신이 모르는 방콕이 숨어 있습니다
+      </p>
+      <div class="hero__scroll">
+        <a href="#intro">
+          아래로
+          <span class="hero__scroll-line"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Intro ===== -->
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="feature animate-on-scroll">
+        <div class="feature__visual">
+          <div class="feature__visual-inner" style="background: linear-gradient(135deg, #F7E7CE 0%, #E8C77B 50%, #C9A84C 100%);">
+            🏛️
+          </div>
+        </div>
+        <div class="feature__content">
+          <span class="section__label">The City of Angels</span>
+          <h2 class="feature__title">세계에서 가장 긴 이름을 가진 도시,<br />그 안에 담긴 이야기</h2>
+          <p class="feature__text">
+            방콕의 공식 명칭은 무려 168글자 — 세계에서 가장 긴 도시 이름으로 기네스 세계기록에 등재되어 있습니다.
+            '천사의 도시'라는 의미를 품은 이곳에서는 400년 된 사원과 루프탑 바가 같은 하늘 아래 공존합니다.
+            매년 2,200만 명이 찾는 이 도시가 특별한 건, 올 때마다 다른 얼굴을 보여주기 때문입니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="stats">
+        <div class="animate-on-scroll delay-1">
+          <div class="stat__number">400+</div>
+          <div class="stat__label">사원과 유적지</div>
+        </div>
+        <div class="animate-on-scroll delay-2">
+          <div class="stat__number">2,200만</div>
+          <div class="stat__label">연간 방문객</div>
+        </div>
+        <div class="animate-on-scroll delay-3">
+          <div class="stat__number">5시간</div>
+          <div class="stat__label">인천 직항 거리</div>
+        </div>
+        <div class="animate-on-scroll delay-4">
+          <div class="stat__number">1,500원</div>
+          <div class="stat__label">한 끼 길거리 음식</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Guide Cards ===== -->
+  <section class="section" id="guides">
+    <div class="container">
+      <div class="animate-on-scroll">
+        <span class="section__label">Explore Bangkok</span>
+        <h2 class="section__title">당신의 방콕은 어디서 시작되나요?</h2>
+        <p class="section__desc">
+          새벽 사원의 종소리부터 자정 야시장의 열기까지, 테마별로 방콕을 탐험하세요.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- Temple Card -->
+        <a href="/guide/temples" class="card animate-on-scroll delay-1">
+          <div class="card__image">
+            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #F7E7CE, #D4A843);">
+              🛕
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Temples</span>
+            <h3 class="card__title">황금빛 사원 순례</h3>
+            <p class="card__text">
+              에메랄드 불상의 신비, 46미터 와불의 압도감, 새벽빛에 물드는 왓 아룬 — 방콕 3대 사원의 하루 코스.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="card__link">자세히 보기 →</span>
+          </div>
+        </a>
+
+        <!-- Food Card -->
+        <a href="/guide/food" class="card animate-on-scroll delay-2">
+          <div class="card__image">
+            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #FFE4C4, #E8945A);">
+              🍜
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Street Food</span>
+            <h3 class="card__title">길거리 음식 천국</h3>
+            <p class="card__text">
+              팟타이, 똠얌꿍, 망고 스티키 라이스까지. 방콕의 골목골목에서 만나는 미식의 세계를 탐험하세요.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="card__link">자세히 보기 →</span>
+          </div>
+        </a>
+
+        <!-- Market Card -->
+        <a href="/guide/markets" class="card animate-on-scroll delay-3">
+          <div class="card__image">
+            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #E8F5E9, #66BB6A);">
+              🏪
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Markets</span>
+            <h3 class="card__title">시장과 쇼핑의 낙원</h3>
+            <p class="card__text">
+              짜뚜짝 주말 시장부터 수상시장, 야시장까지. 방콕에서만 경험할 수 있는 쇼핑 문화를 만나보세요.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="card__link">자세히 보기 →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Highlights (Dark Section) ===== -->
+  <section class="section section--dark" id="highlights">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--space-lg);">
+        <span class="section__label">Why Bangkok?</span>
+        <h2 class="section__title">방콕이 특별한 이유</h2>
+      </div>
+
+      <div class="highlights">
+        <div class="highlight animate-on-scroll delay-1">
+          <div class="highlight__icon">💰</div>
+          <h3 class="highlight__title">가성비의 천국</h3>
+          <p class="highlight__text">
+            고급 호텔부터 저렴한 호스텔까지,
+            5성급 스파를 한국 가격의 1/3에 즐기고
+            미슐랭 맛집을 2,000원에 경험할 수 있습니다.
+          </p>
+        </div>
+        <div class="highlight animate-on-scroll delay-2">
+          <div class="highlight__icon">🌏</div>
+          <h3 class="highlight__title">문화의 교차로</h3>
+          <p class="highlight__text">
+            태국, 중국, 인도 문화가 어우러진 독특한 도시.
+            전통 사원 옆 초현대식 빌딩이 공존하는
+            아시아에서 가장 다채로운 도시입니다.
+          </p>
+        </div>
+        <div class="highlight animate-on-scroll delay-3">
+          <div class="highlight__icon">✈️</div>
+          <h3 class="highlight__title">편리한 접근성</h3>
+          <p class="highlight__text">
+            인천에서 직항 5시간 30분.
+            BTS, MRT 등 대중교통이 잘 발달되어 있어
+            처음 방문해도 쉽게 여행할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Culture Feature ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature feature--reverse animate-on-scroll">
+        <div class="feature__visual">
+          <div class="feature__visual-inner" style="background: linear-gradient(135deg, #FCE4EC, #F48FB1);">
+            🌺
+          </div>
+        </div>
+        <div class="feature__content">
+          <span class="section__label">Culture & Life</span>
+          <h2 class="feature__title">미소의 나라,<br />태국의 일상 속으로</h2>
+          <p class="feature__text">
+            '사와디캅'이라는 인사와 함께 시작되는 태국의 하루.
+            와이(Wai)라고 불리는 합장 인사는 상대를 존중하는 태국인의 따뜻한 마음을 담고 있습니다.
+            방콕의 골목을 걷다 보면, 사원에서 울려 퍼지는 종소리, 길가에 놓인 작은 사당,
+            그리고 어디서든 만날 수 있는 사람들의 미소가 여행의 피로를 녹여줍니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Quick Tips ===== -->
+  <section class="section section--alt" id="tips">
+    <div class="container">
+      <div class="animate-on-scroll">
+        <span class="section__label">Quick Tips</span>
+        <h2 class="section__title">알아두면 좋은 여행 팁</h2>
+        <p class="section__desc">첫 방콕 여행자를 위한 핵심 가이드</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip animate-on-scroll delay-1">
+          <div class="tip__number">01</div>
+          <div>
+            <h3 class="tip__title">여행 시기</h3>
+            <p class="tip__text">11월~2월이 건기로 가장 쾌적합니다. 3~5월은 무더위, 6~10월은 우기입니다. 우기에도 스콜은 보통 1~2시간 내로 그칩니다.</p>
+          </div>
+        </div>
+        <div class="tip animate-on-scroll delay-2">
+          <div class="tip__number">02</div>
+          <div>
+            <h3 class="tip__title">교통수단</h3>
+            <p class="tip__text">BTS(스카이트레인)와 MRT(지하철)가 가장 편리합니다. 택시는 반드시 미터기를 사용하세요. 그랩(Grab) 앱도 추천합니다.</p>
+          </div>
+        </div>
+        <div class="tip animate-on-scroll delay-3">
+          <div class="tip__number">03</div>
+          <div>
+            <h3 class="tip__title">사원 에티켓</h3>
+            <p class="tip__text">사원 방문 시 어깨와 무릎을 덮는 옷을 착용하세요. 신발은 입구에서 벗고, 불상보다 높은 곳에 앉지 마세요.</p>
+          </div>
+        </div>
+        <div class="tip animate-on-scroll delay-4">
+          <div class="tip__number">04</div>
+          <div>
+            <h3 class="tip__title">환전 & 결제</h3>
+            <p class="tip__text">공항보다 시내 환전소가 유리합니다. 수퍼리치(SuperRich) 환전소를 추천합니다. 대형 쇼핑몰은 카드 결제 가능합니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="/guide/tips" class="btn animate-on-scroll">여행 팁 더 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container">
+      <h2 class="cta__title animate-on-scroll">
+        당신의 방콕 여행이<br />시작됩니다
+      </h2>
+      <p class="cta__text animate-on-scroll delay-1">
+        황금빛 사원, 향기로운 음식, 따뜻한 미소.<br />
+        방콕은 언제나 당신을 기다리고 있습니다.
+      </p>
+      <a href="#guides" class="btn animate-on-scroll delay-2">가이드 둘러보기</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
