@@ -4,9 +4,33 @@ const year = new Date().getFullYear();
 
 <footer class="footer">
   <div class="container">
-    <div class="footer__inner">
-      <a href="/" class="footer__logo">BKK Guide</a>
-      <p class="footer__text">&copy; {year} Bangkok Travel Guide. All rights reserved.</p>
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand-name">BKK Guide</div>
+        <p class="footer__brand-desc">
+          방콕 여행의 모든 것 — 호텔, 사원, 음식, 시장, 그리고 현지인처럼 즐기는 팁까지.
+        </p>
+      </div>
+      <div>
+        <h4 class="footer__heading">가이드</h4>
+        <ul class="footer__links">
+          <li><a href="/guide/hotels" class="footer__link">호텔 추천</a></li>
+          <li><a href="/guide/temples" class="footer__link">사원 순례</a></li>
+          <li><a href="/guide/food" class="footer__link">길거리 음식</a></li>
+          <li><a href="/guide/markets" class="footer__link">시장 & 쇼핑</a></li>
+          <li><a href="/guide/tips" class="footer__link">여행 팁</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__heading">Quick Info</h4>
+        <p class="footer__info-item">최적 여행 시기: 11월~2월</p>
+        <p class="footer__info-item">시차: 한국 -2시간</p>
+        <p class="footer__info-item">통화: 태국 바트 (THB)</p>
+        <p class="footer__info-item">인천→방콕: 직항 약 5시간</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      &copy; {year} BKK Guide. All rights reserved.
     </div>
   </div>
 </footer>

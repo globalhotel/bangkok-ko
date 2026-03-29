@@ -2,14 +2,17 @@
 import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import BackToTop from '../components/BackToTop.astro';
 ---
 
 <Layout title="방콕 여행 가이드 — 천사의 도시를 만나다">
   <Nav />
 
-  <!-- ===== Hero ===== -->
+  <!-- Hero -->
   <section class="hero" id="top">
-    <div class="hero__bg"></div>
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=1600&q=80" alt="방콕 왓 아룬 야경" loading="eager" />
+    </div>
     <div class="hero__overlay"></div>
     <div class="hero__content">
       <span class="hero__tag">Thailand · Bangkok</span>
@@ -20,25 +23,23 @@ import Footer from '../components/Footer.astro';
         황금빛 첨탑 아래, 향신료 연기 피어오르는 골목 어딘가에<br />
         아직 당신이 모르는 방콕이 숨어 있습니다
       </p>
-      <div class="hero__scroll">
-        <a href="#intro">
-          아래로
-          <span class="hero__scroll-line"></span>
-        </a>
-      </div>
+    </div>
+    <div class="hero__scroll">
+      <a href="#intro">
+        scroll
+        <span class="hero__scroll-line"></span>
+      </a>
     </div>
   </section>
 
-  <!-- ===== Intro ===== -->
+  <!-- Intro -->
   <section class="section" id="intro">
     <div class="container">
-      <div class="feature animate-on-scroll">
-        <div class="feature__visual">
-          <div class="feature__visual-inner" style="background: linear-gradient(135deg, #F7E7CE 0%, #E8C77B 50%, #C9A84C 100%);">
-            🏛️
-          </div>
+      <div class="feature anim">
+        <div class="feature__img">
+          <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80" alt="방콕 왕궁" loading="lazy" />
         </div>
-        <div class="feature__content">
+        <div class="feature__body">
           <span class="section__label">The City of Angels</span>
           <h2 class="feature__title">세계에서 가장 긴 이름을 가진 도시,<br />그 안에 담긴 이야기</h2>
           <p class="feature__text">
@@ -51,224 +52,191 @@ import Footer from '../components/Footer.astro';
     </div>
   </section>
 
-  <!-- ===== Stats ===== -->
+  <!-- Stats -->
   <section class="section section--alt">
     <div class="container">
       <div class="stats">
-        <div class="animate-on-scroll delay-1">
-          <div class="stat__number">400+</div>
+        <div class="anim d1">
+          <div class="stat__num">400+</div>
           <div class="stat__label">사원과 유적지</div>
         </div>
-        <div class="animate-on-scroll delay-2">
-          <div class="stat__number">2,200만</div>
+        <div class="anim d2">
+          <div class="stat__num">2,200만</div>
           <div class="stat__label">연간 방문객</div>
         </div>
-        <div class="animate-on-scroll delay-3">
-          <div class="stat__number">5시간</div>
+        <div class="anim d3">
+          <div class="stat__num">5시간</div>
           <div class="stat__label">인천 직항 거리</div>
         </div>
-        <div class="animate-on-scroll delay-4">
-          <div class="stat__number">1,500원</div>
+        <div class="anim d4">
+          <div class="stat__num">1,500원</div>
           <div class="stat__label">한 끼 길거리 음식</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Guide Cards ===== -->
-  <section class="section" id="guides">
-    <div class="container">
-      <div class="animate-on-scroll">
-        <span class="section__label">Explore Bangkok</span>
-        <h2 class="section__title">당신의 방콕은 어디서 시작되나요?</h2>
-        <p class="section__desc">
-          새벽 사원의 종소리부터 자정 야시장의 열기까지, 테마별로 방콕을 탐험하세요.
-        </p>
-      </div>
-
-      <div class="card-grid">
-        <!-- Temple Card -->
-        <a href="/guide/temples" class="card animate-on-scroll delay-1">
-          <div class="card__image">
-            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #F7E7CE, #D4A843);">
-              🛕
-            </div>
-          </div>
-          <div class="card__body">
-            <span class="card__category">Temples</span>
-            <h3 class="card__title">황금빛 사원 순례</h3>
-            <p class="card__text">
-              에메랄드 불상의 신비, 46미터 와불의 압도감, 새벽빛에 물드는 왓 아룬 — 방콕 3대 사원의 하루 코스.
-            </p>
-          </div>
-          <div class="card__footer">
-            <span class="card__link">자세히 보기 →</span>
-          </div>
-        </a>
-
-        <!-- Food Card -->
-        <a href="/guide/food" class="card animate-on-scroll delay-2">
-          <div class="card__image">
-            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #FFE4C4, #E8945A);">
-              🍜
-            </div>
-          </div>
-          <div class="card__body">
-            <span class="card__category">Street Food</span>
-            <h3 class="card__title">길거리 음식 천국</h3>
-            <p class="card__text">
-              미슐랭 셰프도 줄 서는 2,000원짜리 팟타이부터 중독성 만점 똠얌꿍까지. 미식의 골목으로 안내합니다.
-            </p>
-          </div>
-          <div class="card__footer">
-            <span class="card__link">자세히 보기 →</span>
-          </div>
-        </a>
-
-        <!-- Market Card -->
-        <a href="/guide/markets" class="card animate-on-scroll delay-3">
-          <div class="card__image">
-            <div class="card__image-inner card__image-placeholder" style="background: linear-gradient(135deg, #E8F5E9, #66BB6A);">
-              🏪
-            </div>
-          </div>
-          <div class="card__body">
-            <span class="card__category">Markets</span>
-            <h3 class="card__title">시장과 쇼핑의 낙원</h3>
-            <p class="card__text">
-              15,000개 점포의 짜뚜짝, 배 위에서 흥정하는 수상시장, 강변 야시장 — 지갑과 감각이 모두 즐거운 곳.
-            </p>
-          </div>
-          <div class="card__footer">
-            <span class="card__link">자세히 보기 →</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Highlights (Dark Section) ===== -->
+  <!-- Why Bangkok -->
   <section class="section section--dark" id="highlights">
     <div class="container">
-      <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--space-lg);">
+      <div class="anim" style="text-align:center; margin-bottom:var(--space-lg);">
         <span class="section__label">Why Bangkok?</span>
         <h2 class="section__title">수많은 도시 중에 방콕인 이유</h2>
       </div>
-
       <div class="highlights">
-        <div class="highlight animate-on-scroll delay-1">
-          <div class="highlight__icon">💰</div>
-          <h3 class="highlight__title">가성비의 천국</h3>
-          <p class="highlight__text">
-            5성급 스파를 한국의 1/3 가격에,
-            미슐랭 빕 구르망 맛집을 2,000원에.
-            같은 예산으로 두 배의 경험을 할 수 있는 도시입니다.
-          </p>
+        <div class="hl anim d1">
+          <div class="hl__icon">💰</div>
+          <h3 class="hl__title">가성비의 천국</h3>
+          <p class="hl__text">5성급 스파를 한국의 1/3 가격에, 미슐랭 빕 구르망 맛집을 2,000원에. 같은 예산으로 두 배의 경험.</p>
         </div>
-        <div class="highlight animate-on-scroll delay-2">
-          <div class="highlight__icon">🌏</div>
-          <h3 class="highlight__title">문화의 교차로</h3>
-          <p class="highlight__text">
-            태국, 중국, 인도 문화가 어우러진 독특한 도시.
-            전통 사원 옆 초현대식 빌딩이 공존하는
-            아시아에서 가장 다채로운 도시입니다.
-          </p>
+        <div class="hl anim d2">
+          <div class="hl__icon">🌏</div>
+          <h3 class="hl__title">문화의 교차로</h3>
+          <p class="hl__text">240년 된 왕궁 옆에 선 마하나콘 타워. 태국, 중국, 인도 문화가 켜켜이 쌓인 도시.</p>
         </div>
-        <div class="highlight animate-on-scroll delay-3">
-          <div class="highlight__icon">✈️</div>
-          <h3 class="highlight__title">편리한 접근성</h3>
-          <p class="highlight__text">
-            인천에서 직항 5시간 30분.
-            BTS, MRT 등 대중교통이 잘 발달되어 있어
-            처음 방문해도 쉽게 여행할 수 있습니다.
-          </p>
+        <div class="hl anim d3">
+          <div class="hl__icon">✈️</div>
+          <h3 class="hl__title">편리한 접근성</h3>
+          <p class="hl__text">인천에서 직항 5시간. BTS, MRT, 수상보트까지 대중교통이 잘 갖춰져 있어 누구나 자유롭게.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Culture Feature ===== -->
+  <!-- Culture -->
   <section class="section">
     <div class="container">
-      <div class="feature feature--reverse animate-on-scroll">
-        <div class="feature__visual">
-          <div class="feature__visual-inner" style="background: linear-gradient(135deg, #FCE4EC, #F48FB1);">
-            🌺
-          </div>
+      <div class="feature feature--rev anim">
+        <div class="feature__img">
+          <img src="https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=800&q=80" alt="태국 전통 문화" loading="lazy" />
         </div>
-        <div class="feature__content">
+        <div class="feature__body">
           <span class="section__label">Culture & Life</span>
-          <h2 class="feature__title">미소의 나라,<br />태국의 일상 속으로</h2>
+          <h2 class="feature__title">사와디캅 한마디에<br />녹아드는 낯선 도시</h2>
           <p class="feature__text">
-            '사와디캅'이라는 인사와 함께 시작되는 태국의 하루.
-            와이(Wai)라고 불리는 합장 인사는 상대를 존중하는 태국인의 따뜻한 마음을 담고 있습니다.
-            방콕의 골목을 걷다 보면, 사원에서 울려 퍼지는 종소리, 길가에 놓인 작은 사당,
-            그리고 어디서든 만날 수 있는 사람들의 미소가 여행의 피로를 녹여줍니다.
+            두 손을 모아 가슴 앞에 올리는 '와이(Wai)' 인사 — 그 작은 제스처 하나에 태국 사람들의 따뜻함이 담겨 있습니다.
+            사원에서 울려 퍼지는 종소리, 길모퉁이 작은 사당에 올려진 꽃,
+            그리고 눈이 마주치면 먼저 건네는 미소. 방콕은 그렇게 낯선 여행자를 스며들게 합니다.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Quick Tips ===== -->
-  <section class="section section--alt" id="tips">
+  <!-- Guide Cards -->
+  <section class="section section--alt" id="guides">
     <div class="container">
-      <div class="animate-on-scroll">
-        <span class="section__label">Quick Tips</span>
-        <h2 class="section__title">알아두면 좋은 여행 팁</h2>
-        <p class="section__desc">첫 방콕 여행자를 위한 핵심 가이드</p>
+      <div class="anim">
+        <span class="section__label">Explore Bangkok</span>
+        <h2 class="section__title">당신의 방콕은 어디서 시작되나요?</h2>
+        <p class="section__desc">새벽 사원의 종소리부터 자정 야시장의 열기까지, 테마별로 탐험하세요.</p>
       </div>
 
-      <div class="tips-grid">
-        <div class="tip animate-on-scroll delay-1">
-          <div class="tip__number">01</div>
-          <div>
-            <h3 class="tip__title">여행 시기</h3>
-            <p class="tip__text">11월~2월이 건기로 가장 쾌적합니다. 3~5월은 무더위, 6~10월은 우기입니다. 우기에도 스콜은 보통 1~2시간 내로 그칩니다.</p>
+      <div class="card-grid">
+        <a href="/guide/hotels" class="card anim d1">
+          <div class="card__img">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="방콕 럭셔리 호텔 수영장" loading="lazy" />
           </div>
-        </div>
-        <div class="tip animate-on-scroll delay-2">
-          <div class="tip__number">02</div>
-          <div>
-            <h3 class="tip__title">교통수단</h3>
-            <p class="tip__text">BTS(스카이트레인)와 MRT(지하철)가 가장 편리합니다. 택시는 반드시 미터기를 사용하세요. 그랩(Grab) 앱도 추천합니다.</p>
+          <div class="card__body">
+            <span class="card__cat">Hotels</span>
+            <h3 class="card__title">방콕 호텔 완벽 가이드</h3>
+            <p class="card__text">짜오프라야 강변 리조트부터 가성비 부티크까지. 유튜브에서 소개한 호텔들의 솔직 리뷰.</p>
           </div>
-        </div>
-        <div class="tip animate-on-scroll delay-3">
-          <div class="tip__number">03</div>
-          <div>
-            <h3 class="tip__title">사원 에티켓</h3>
-            <p class="tip__text">사원 방문 시 어깨와 무릎을 덮는 옷을 착용하세요. 신발은 입구에서 벗고, 불상보다 높은 곳에 앉지 마세요.</p>
-          </div>
-        </div>
-        <div class="tip animate-on-scroll delay-4">
-          <div class="tip__number">04</div>
-          <div>
-            <h3 class="tip__title">환전 & 결제</h3>
-            <p class="tip__text">공항보다 시내 환전소가 유리합니다. 수퍼리치(SuperRich) 환전소를 추천합니다. 대형 쇼핑몰은 카드 결제 가능합니다.</p>
-          </div>
-        </div>
-      </div>
+          <div class="card__foot"><span class="card__more">호텔 리뷰 보기 →</span></div>
+        </a>
 
-      <div style="text-align: center; margin-top: var(--space-xl);">
-        <a href="/guide/tips" class="btn animate-on-scroll">여행 팁 더 보기 →</a>
+        <a href="/guide/temples" class="card anim d2">
+          <div class="card__img">
+            <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=600&q=80" alt="왓 아룬 사원" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Temples</span>
+            <h3 class="card__title">황금빛 사원 순례</h3>
+            <p class="card__text">에메랄드 불상의 신비, 46미터 와불, 새벽빛 왓 아룬 — 3대 사원 하루 코스.</p>
+          </div>
+          <div class="card__foot"><span class="card__more">자세히 보기 →</span></div>
+        </a>
+
+        <a href="/guide/food" class="card anim d3">
+          <div class="card__img">
+            <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600&q=80" alt="방콕 길거리 음식" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Street Food</span>
+            <h3 class="card__title">길거리 음식 천국</h3>
+            <p class="card__text">미슐랭 셰프도 줄 서는 2,000원짜리 팟타이부터 중독성 만점 똠얌꿍까지.</p>
+          </div>
+          <div class="card__foot"><span class="card__more">자세히 보기 →</span></div>
+        </a>
+
+        <a href="/guide/markets" class="card anim d4">
+          <div class="card__img">
+            <img src="https://images.unsplash.com/photo-1534766555764-ce878a4e947d?w=600&q=80" alt="방콕 수상시장" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Markets</span>
+            <h3 class="card__title">시장과 쇼핑의 낙원</h3>
+            <p class="card__text">15,000개 점포의 짜뚜짝, 배 위에서 흥정하는 수상시장, 강변 야시장.</p>
+          </div>
+          <div class="card__foot"><span class="card__more">자세히 보기 →</span></div>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ===== CTA ===== -->
+  <!-- Tips -->
+  <section class="section" id="tips">
+    <div class="container">
+      <div class="anim">
+        <span class="section__label">Before You Go</span>
+        <h2 class="section__title">알아두면 두 배로 즐거운 여행 팁</h2>
+        <p class="section__desc">첫 방콕이라면 이것만큼은 꼭 챙기세요</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip anim d1">
+          <div class="tip__num">01</div>
+          <div>
+            <h3 class="tip__title">여행 시기</h3>
+            <p class="tip__text">11~2월이 건기로 가장 쾌적. 우기에도 스콜은 1~2시간 내로 그칩니다.</p>
+          </div>
+        </div>
+        <div class="tip anim d2">
+          <div class="tip__num">02</div>
+          <div>
+            <h3 class="tip__title">교통수단</h3>
+            <p class="tip__text">BTS·MRT가 가장 편리. 택시는 미터기 필수, 그랩(Grab) 앱도 추천.</p>
+          </div>
+        </div>
+        <div class="tip anim d3">
+          <div class="tip__num">03</div>
+          <div>
+            <h3 class="tip__title">사원 에티켓</h3>
+            <p class="tip__text">어깨와 무릎을 덮는 옷. 신발은 입구에서, 불상보다 높이 앉지 마세요.</p>
+          </div>
+        </div>
+        <div class="tip anim d4">
+          <div class="tip__num">04</div>
+          <div>
+            <h3 class="tip__title">환전 & 결제</h3>
+            <p class="tip__text">시내 수퍼리치(SuperRich) 환전소가 최고. 대형몰은 카드 결제 가능.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:var(--space-xl);">
+        <a href="/guide/tips" class="btn btn--outline-dark anim">여행 팁 더 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
   <section class="cta">
     <div class="container">
-      <h2 class="cta__title animate-on-scroll">
-        당신의 방콕 여행이<br />시작됩니다
-      </h2>
-      <p class="cta__text animate-on-scroll delay-1">
-        황금빛 사원, 향기로운 음식, 따뜻한 미소.<br />
-        방콕은 언제나 당신을 기다리고 있습니다.
-      </p>
-      <a href="#guides" class="btn animate-on-scroll delay-2">가이드 둘러보기</a>
+      <h2 class="cta__title anim">다음 여행지,<br />방콕이면 충분합니다</h2>
+      <p class="cta__text anim d1">사원의 황금빛, 골목의 향신료, 사람들의 미소 —<br />한 번 가면 다시 돌아오게 되는 도시.</p>
+      <a href="#guides" class="btn anim d2">방콕 탐험 시작하기</a>
     </div>
   </section>
 
   <Footer />
+  <BackToTop />
 </Layout>

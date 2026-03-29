@@ -1,0 +1,182 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import BackToTop from '../../components/BackToTop.astro';
+---
+
+<Layout title="방콕 호텔 가이드 — 유튜브에서 소개한 숙소 총정리">
+  <Nav />
+
+  <section class="guide-hero">
+    <div class="guide-hero__bg">
+      <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1400&q=80" alt="방콕 호텔 인피니티 풀" loading="eager" />
+    </div>
+    <div class="container">
+      <div class="guide-hero__content">
+        <h1 class="guide-hero__title">방콕 호텔 완벽 가이드</h1>
+        <p class="guide-hero__desc">
+          유튜브에서 직접 소개한 방콕 호텔들의 솔직 리뷰.<br />
+          럭셔리부터 가성비까지, 여행 스타일별 숙소를 추천합니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-content">
+    <div class="prose">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/">홈</a>
+        <span class="breadcrumb__sep">/</span>
+        <a href="/#guides">가이드</a>
+        <span class="breadcrumb__sep">/</span>
+        <span>호텔</span>
+      </nav>
+
+      <h2 id="luxury">럭셔리 호텔 — 특별한 날을 위한 선택</h2>
+
+      <h3>만다린 오리엔탈 방콕 (Mandarin Oriental Bangkok)</h3>
+      <p>
+        1876년 개업한 아시아 최고의 전통 럭셔리 호텔. 짜오프라야 강변에 위치하여
+        객실에서 바라보는 강 전망이 압도적입니다.
+        서머셋 몸의 단골 호텔로도 유명하며, 작가의 라운지(Authors' Lounge)에서의 애프터눈 티는
+        방콕 여행의 버킷리스트 경험 중 하나입니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 짜오프라야 강변, 사판 탁신역 인근<br />
+          <strong>가격대:</strong> 1박 약 40~80만원<br />
+          <strong>추천 포인트:</strong> 강변 인피니티 풀, 미슐랭 레스토랑, 전용 보트 셔틀<br />
+          <strong>예약 팁:</strong> 리버 윙(River Wing) 객실이 가성비 최고. 비수기(6~10월)에는 30% 이상 할인
+        </p>
+      </div>
+
+      <h3>르부아 앳 스테이트 타워 (lebua at State Tower)</h3>
+      <p>
+        영화 '행오버 2'에 등장해 세계적으로 유명해진 호텔.
+        64층 루프탑 바 '스카이 바(Sky Bar)'에서 바라보는 방콕 야경은 말 그대로 숨이 멎습니다.
+        올 스위트 호텔로, 가장 작은 객실도 62㎡의 넉넉한 크기를 자랑합니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 실롬(Silom) 지역, BTS 사판 탁신역 도보 5분<br />
+          <strong>가격대:</strong> 1박 약 20~50만원<br />
+          <strong>추천 포인트:</strong> 64층 스카이 바, 전 객실 스위트, 짜오프라야 강 전망<br />
+          <strong>예약 팁:</strong> 스카이 바는 숙박객도 예약 필수. 드레스 코드 있음 (반바지, 슬리퍼 불가)
+        </p>
+      </div>
+
+      <h3>시암 켐핀스키 (Siam Kempinski Hotel Bangkok)</h3>
+      <p>
+        방콕 최대 쇼핑 지구인 시암 한복판에 위치한 5성급 호텔.
+        시암 파라곤, 시암 센터와 직접 연결되어 쇼핑을 즐기기에 최적의 위치입니다.
+        도심 속 오아시스 같은 대형 수영장이 인상적이며,
+        조식 뷔페는 방콕 호텔 중 최고 수준으로 평가받습니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 시암(Siam), BTS 시암역 바로 앞<br />
+          <strong>가격대:</strong> 1박 약 25~60만원<br />
+          <strong>추천 포인트:</strong> 쇼핑몰 직결, 대형 가든 풀, 최고급 조식 뷔페<br />
+          <strong>예약 팁:</strong> 시암 뷰 객실보다 가든 뷰가 수영장과 가까워 더 추천
+        </p>
+      </div>
+
+      <h2 id="boutique">부티크 호텔 — 개성 있는 숙소를 원한다면</h2>
+
+      <h3>더 무스탕 네로 (The Mustang Nero)</h3>
+      <p>
+        방콕 구시가지 프라나콘 지역에 위치한 부티크 호텔.
+        옛 건물을 리노베이션한 인더스트리얼 감성의 인테리어가 특별합니다.
+        왕궁과 카오산 로드가 도보 거리에 있어 구시가지 관광의 베이스캠프로 최적입니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 프라나콘(Phra Nakhon), 왕궁 도보 15분<br />
+          <strong>가격대:</strong> 1박 약 8~15만원<br />
+          <strong>추천 포인트:</strong> 인스타 감성 인테리어, 루프탑 바, 왕궁 근접<br />
+          <strong>예약 팁:</strong> 객실 수가 적어 주말에는 조기 마감. 최소 2주 전 예약 권장
+        </p>
+      </div>
+
+      <h3>아드 립 방콕 (Ad Lib Bangkok)</h3>
+      <p>
+        쑤쿰빗(Sukhumvit) 소이 1에 위치한 모던 부티크 호텔.
+        깔끔한 미니멀 디자인과 합리적인 가격으로 젊은 여행자들에게 인기입니다.
+        BTS 플로엔칫역에서 도보 5분, 나나역에서 3분으로 교통이 매우 편리합니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 쑤쿰빗 소이 1, BTS 플로엔칫역 도보 5분<br />
+          <strong>가격대:</strong> 1박 약 7~12만원<br />
+          <strong>추천 포인트:</strong> 미니멀 디자인, 최적 교통, 1층 카페<br />
+          <strong>예약 팁:</strong> 조식 포함 패키지가 별도 주문보다 저렴
+        </p>
+      </div>
+
+      <h2 id="budget">가성비 호텔 — 알뜰 여행자를 위한 추천</h2>
+
+      <h3>이비스 방콕 시암 (ibis Bangkok Siam)</h3>
+      <p>
+        시암 지역에서 가장 합리적인 가격의 호텔 중 하나.
+        BTS 내셔널 스타디움역 바로 옆이라 교통이 탁월하며,
+        MBK 센터와 시암 디스커버리가 바로 앞에 있습니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> BTS 내셔널 스타디움역 도보 1분<br />
+          <strong>가격대:</strong> 1박 약 4~7만원<br />
+          <strong>추천 포인트:</strong> 최고의 교통 접근성, 깔끔한 시설<br />
+          <strong>예약 팁:</strong> Accor 멤버십 가입 시 추가 10% 할인. 조식은 주변 길거리 음식이 더 추천
+        </p>
+      </div>
+
+      <h3>나프 호스텔 (NapPark Hostel)</h3>
+      <p>
+        카오산 로드 근처의 디자인 호스텔. 세련된 인테리어와 깨끗한 시설을 자랑합니다.
+        개인 커튼이 있는 캡슐형 침대, 대형 공용 라운지, 옥상 테라스까지 갖추고 있습니다.
+      </p>
+      <div class="info-box">
+        <p class="info-box__title">🏨 호텔 정보</p>
+        <p>
+          <strong>위치:</strong> 카오산 로드 도보 3분<br />
+          <strong>가격대:</strong> 도미토리 1박 약 1.5~3만원 / 개인실 약 5~8만원<br />
+          <strong>추천 포인트:</strong> 디자인 호스텔, 청결, 사교적 분위기<br />
+          <strong>예약 팁:</strong> 금~토 조기 마감 빈번. 2층 침대보다 아래층이 편안함
+        </p>
+      </div>
+
+      <h2 id="area-guide">지역별 숙소 선택 가이드</h2>
+      <p>방콕은 넓은 도시이기 때문에, 여행 스타일에 맞는 지역을 선택하는 것이 중요합니다.</p>
+      <ul>
+        <li><strong>시암 / 치트롬:</strong> 쇼핑 중심지. 처음 방문하는 여행자에게 가장 추천</li>
+        <li><strong>쑤쿰빗:</strong> 국제적 거리. 레스토랑, 바, 나이트라이프</li>
+        <li><strong>실롬 / 사톤:</strong> 루프탑 바와 고급 레스토랑. 럭셔리 호텔 밀집</li>
+        <li><strong>리버사이드:</strong> 강변 분위기. 전통 명품 호텔의 영역</li>
+        <li><strong>카오산 / 프라나콘:</strong> 배낭여행자 거리 + 왕궁 인근 구시가지</li>
+      </ul>
+
+      <h2 id="booking-tips">호텔 예약 꿀팁</h2>
+      <ul>
+        <li><strong>비수기(6~10월)를 노려라:</strong> 호텔 가격 30~50% 저렴</li>
+        <li><strong>Agoda가 동남아 최저가.</strong> 하지만 호텔 직접 예약 시 룸 업그레이드 등 부가 혜택</li>
+        <li><strong>BTS/MRT역 도보 5분 이내:</strong> 교통 체증 감안하면 필수 조건</li>
+        <li><strong>조식 미포함 추천:</strong> 호텔 조식 2~4만원 vs 길거리 아침 1,500원</li>
+        <li><strong>체크인 14시 / 체크아웃 12시:</strong> 일찍 도착 시 짐 맡기고 관광하세요</li>
+      </ul>
+
+      <blockquote>
+        "방콕 호텔의 핵심은 위치입니다. 아무리 좋은 호텔도 교통이 불편하면 매일 택시비로 호텔비만큼 나갑니다."
+      </blockquote>
+    </div>
+  </section>
+
+  <Footer />
+  <BackToTop />
+</Layout>

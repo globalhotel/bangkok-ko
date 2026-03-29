@@ -1,35 +1,33 @@
 ---
-const navItems = [
+const items = [
+  { label: '호텔', href: '/guide/hotels' },
   { label: '사원', href: '/guide/temples' },
   { label: '음식', href: '/guide/food' },
   { label: '시장', href: '/guide/markets' },
   { label: '여행팁', href: '/guide/tips' },
 ];
+const path = Astro.url.pathname;
 ---
 
-<nav class="nav" id="main-nav">
+<nav class="nav" id="nav">
   <div class="nav__inner">
-    <a href="/" class="nav__logo">BKK</a>
+    <a href="/" class="nav__logo">BKK Guide</a>
     <ul class="nav__links">
-      {navItems.map((item) => (
+      {items.map((i) => (
         <li>
-          <a href={item.href} class="nav__link">{item.label}</a>
+          <a href={i.href} class:list={['nav__link', { 'nav__link--active': path.startsWith(i.href) }]}>{i.label}</a>
         </li>
       ))}
     </ul>
-    <button class="nav__toggle" aria-label="메뉴 열기" id="nav-toggle">
-      <span></span>
-      <span></span>
-      <span></span>
+    <button class="nav__toggle" aria-label="메뉴" aria-expanded="false" id="nav-toggle">
+      <span></span><span></span><span></span>
     </button>
   </div>
-
-  <!-- Mobile menu -->
   <div class="mobile-menu" id="mobile-menu">
     <ul class="mobile-menu__links">
-      {navItems.map((item) => (
+      {items.map((i) => (
         <li>
-          <a href={item.href} class="mobile-menu__link">{item.label}</a>
+          <a href={i.href} class:list={['mobile-menu__link', { 'mobile-menu__link--active': path.startsWith(i.href) }]}>{i.label}</a>
         </li>
       ))}
     </ul>
@@ -39,37 +37,40 @@ const navItems = [
 <style>
   .mobile-menu {
     display: none;
-    padding: var(--space-md);
-    background: rgba(250, 248, 245, 0.98);
+    padding: 1rem 1.5rem 1.5rem;
+    background: rgba(245,244,240,0.97);
     backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
   }
-
-  .mobile-menu.is-open {
-    display: block;
-  }
-
+  .mobile-menu.is-open { display: block; }
   .mobile-menu__links {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: var(--space-sm);
   }
-
   .mobile-menu__link {
     display: block;
-    padding: var(--space-sm) 0;
-    font-size: var(--font-size-lg);
+    padding: 0.75rem 0;
+    font-size: var(--fs-base);
     font-weight: 500;
-    color: var(--color-text);
+    color: var(--color-text-muted);
     border-bottom: 1px solid var(--color-border);
+    transition: color 0.3s;
+  }
+  .mobile-menu__link:hover,
+  .mobile-menu__link--active {
+    color: var(--color-text);
   }
 </style>
 
 <script>
-  const toggle = document.getElementById('nav-toggle');
-  const menu = document.getElementById('mobile-menu');
-
-  toggle?.addEventListener('click', () => {
-    menu?.classList.toggle('is-open');
+  const t = document.getElementById('nav-toggle');
+  const m = document.getElementById('mobile-menu');
+  const n = document.getElementById('nav');
+  t?.addEventListener('click', () => {
+    const open = m?.classList.toggle('is-open');
+    n?.classList.toggle('is-open');
+    t.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
   });
 </script>

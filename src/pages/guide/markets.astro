@@ -2,71 +2,62 @@
 import Layout from '../../layouts/Layout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
+import BackToTop from '../../components/BackToTop.astro';
 ---
 
 <Layout title="방콕 시장 가이드 — 시장과 쇼핑의 낙원">
   <Nav />
 
   <section class="guide-hero">
+    <div class="guide-hero__bg">
+      <img src="https://images.unsplash.com/photo-1534766555764-ce878a4e947d?w=1400&q=80" alt="방콕 수상시장" loading="eager" />
+    </div>
     <div class="container">
-      <div class="guide-hero__icon">🏪</div>
-      <h1 class="guide-hero__title">시장과 쇼핑의 낙원</h1>
-      <p class="guide-hero__desc">
-        세계 최대의 주말 시장부터 운하 위 수상시장까지,<br />
-        방콕의 시장은 그 자체로 하나의 여행입니다.
-      </p>
+      <div class="guide-hero__content">
+        <h1 class="guide-hero__title">시장과 쇼핑의 낙원</h1>
+        <p class="guide-hero__desc">
+          15,000개 점포의 짜뚜짝부터 운하 위의 수상시장까지,<br />
+          흥정의 즐거움이 곧 여행의 즐거움입니다.
+        </p>
+      </div>
     </div>
   </section>
 
   <section class="guide-content">
     <div class="prose">
-      <a href="/" class="back-link">← 메인으로 돌아가기</a>
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/">홈</a>
+        <span class="breadcrumb__sep">/</span>
+        <a href="/#guides">가이드</a>
+        <span class="breadcrumb__sep">/</span>
+        <span>시장</span>
+      </nav>
 
       <h2>짜뚜짝 주말 시장 (Chatuchak Weekend Market)</h2>
-      <p>
-        세계 최대 규모의 주말 시장. 35에이커의 부지에 15,000개 이상의 점포가 들어서 있습니다.
-        의류, 수공예품, 빈티지 가구, 식물, 반려동물 용품, 예술 작품까지
-        없는 것이 없는 방콕 최고의 쇼핑 명소입니다.
-      </p>
-      <p>
-        시장이 워낙 넓어 하루에 다 둘러보기 어렵습니다.
-        섹션별로 나뉘어 있으니, 관심 있는 카테고리를 정해서 방문하는 것이 좋습니다.
-        입구에서 무료 지도를 받을 수 있습니다.
-      </p>
-
+      <p>세계 최대 규모의 주말 시장. 35에이커의 부지에 15,000개 이상의 점포가 있습니다. 의류, 수공예품, 빈티지 가구, 식물, 예술 작품까지 없는 것이 없습니다.</p>
       <div class="info-box">
         <p class="info-box__title">📍 방문 정보</p>
         <p>
-          <strong>운영시간:</strong> 토~일 09:00 – 18:00 (금요일 저녁 일부 오픈)<br />
-          <strong>교통:</strong> BTS 모칫역(Mo Chit) 또는 MRT 짜뚜짝 공원역<br />
-          <strong>팁:</strong> 오전 일찍 가야 덜 붐빕니다. 현금을 충분히 준비하세요<br />
-          <strong>흥정:</strong> 제시된 가격에서 20~30% 할인 요청 가능
+          <strong>운영시간:</strong> 토~일 09:00 – 18:00<br />
+          <strong>교통:</strong> BTS 모칫역 또는 MRT 짜뚜짝 공원역<br />
+          <strong>팁:</strong> 오전 일찍 가야 덜 붐빕니다. 현금 충분히 준비<br />
+          <strong>흥정:</strong> 제시 가격에서 20~30% 할인 요청 가능
         </p>
       </div>
 
       <h2>담넌 사두악 수상시장 (Damnoen Saduak)</h2>
-      <p>
-        방콕에서 약 80km 떨어진 곳에 위치한 태국에서 가장 유명한 수상시장입니다.
-        좁은 운하 위에서 배를 타고 이동하며 신선한 과일, 음식,
-        수공예품을 사고팔 수 있습니다.
-      </p>
-      <p>
-        관광객이 많지만, 운하 위에서 펼쳐지는 독특한 쇼핑 경험은
-        방콕 여행의 하이라이트 중 하나입니다.
-        이른 아침에 방문해야 가장 활기찬 모습을 볼 수 있습니다.
-      </p>
+      <p>방콕에서 약 80km 거리의 가장 유명한 수상시장. 좁은 운하 위에서 배를 타고 이동하며 신선한 과일, 음식, 수공예품을 사고팔 수 있습니다. 이른 아침에 방문해야 활기찬 모습을 볼 수 있습니다.</p>
+      <div class="info-box">
+        <p class="info-box__title">📍 방문 정보</p>
+        <p>
+          <strong>운영시간:</strong> 매일 07:00 – 12:00 (오전이 핵심)<br />
+          <strong>교통:</strong> 방콕에서 투어 버스 또는 택시 약 1.5시간<br />
+          <strong>팁:</strong> 보트 대여 가격 흥정 필수. 오전 7시 전 도착 추천
+        </p>
+      </div>
 
       <h2>아시아티크 더 리버프론트 (Asiatique The Riverfront)</h2>
-      <p>
-        짜오프라야 강변에 위치한 야시장 겸 엔터테인먼트 복합단지.
-        1,500개 이상의 부티크 매장과 40개 이상의 레스토랑이 있으며,
-        대관람차와 칼립소 캬바레 쇼도 즐길 수 있습니다.
-      </p>
-      <p>
-        매일 저녁 무료 셔틀보트가 BTS 사판 탁신역 근처에서 출발합니다.
-        야경이 아름다워 저녁 데이트 코스로도 인기가 높습니다.
-      </p>
-
+      <p>짜오프라야 강변의 야시장 겸 엔터테인먼트 단지. 1,500개 이상의 부티크 매장과 40개 이상의 레스토랑, 대관람차와 캬바레 쇼도 즐길 수 있습니다.</p>
       <div class="info-box">
         <p class="info-box__title">📍 방문 정보</p>
         <p>
@@ -78,23 +69,19 @@ import Footer from '../../components/Footer.astro';
       </div>
 
       <h2>방콕의 쇼핑몰</h2>
-      <p>
-        시장만큼이나 방콕의 쇼핑몰도 인상적입니다.
-        에어컨이 빵빵한 쇼핑몰은 더위를 피하기에도 좋습니다.
-      </p>
       <ul>
-        <li><strong>시암 파라곤 (Siam Paragon):</strong> 방콕 최대 럭셔리 쇼핑몰. 수족관 '시 라이프'도 있음</li>
-        <li><strong>센트럴월드 (CentralWorld):</strong> 동남아 최대 규모의 쇼핑몰. 다양한 브랜드와 푸드코트</li>
-        <li><strong>터미널21 (Terminal 21):</strong> 공항 컨셉의 독특한 쇼핑몰. 층마다 다른 도시 테마</li>
-        <li><strong>아이콘시암 (ICONSIAM):</strong> 강변의 초대형 쇼핑몰. 내부에 수상시장을 재현한 공간이 있음</li>
+        <li><strong>시암 파라곤:</strong> 방콕 최대 럭셔리 쇼핑몰. 수족관 '시 라이프'도 있음</li>
+        <li><strong>센트럴월드:</strong> 동남아 최대 규모. 다양한 브랜드와 푸드코트</li>
+        <li><strong>터미널21:</strong> 공항 컨셉, 층마다 다른 도시 테마</li>
+        <li><strong>아이콘시암:</strong> 강변 초대형 쇼핑몰. 내부 수상시장 재현 공간</li>
       </ul>
 
       <blockquote>
-        "방콕에서 쇼핑할 때 가장 중요한 규칙: 첫 번째 가격에 절대 사지 마세요.
-        웃으며 흥정하는 것도 방콕 쇼핑의 재미입니다."
+        "방콕에서 쇼핑할 때 가장 중요한 규칙: 첫 번째 가격에 절대 사지 마세요."
       </blockquote>
     </div>
   </section>
 
   <Footer />
+  <BackToTop />
 </Layout>

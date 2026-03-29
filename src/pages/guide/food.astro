@@ -2,87 +2,67 @@
 import Layout from '../../layouts/Layout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
+import BackToTop from '../../components/BackToTop.astro';
 ---
 
 <Layout title="방콕 음식 가이드 — 길거리 음식 천국">
   <Nav />
 
   <section class="guide-hero">
+    <div class="guide-hero__bg">
+      <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=1400&q=80" alt="방콕 길거리 음식" loading="eager" />
+    </div>
     <div class="container">
-      <div class="guide-hero__icon">🍜</div>
-      <h1 class="guide-hero__title">길거리 음식 천국</h1>
-      <p class="guide-hero__desc">
-        방콕은 세계 최고의 길거리 음식 도시입니다.<br />
-        미슐랭 스타 셰프도 인정한 그 맛을 소개합니다.
-      </p>
+      <div class="guide-hero__content">
+        <h1 class="guide-hero__title">길거리 음식 천국</h1>
+        <p class="guide-hero__desc">
+          CNN이 선정한 세계 최고의 길거리 음식 도시.<br />
+          한 끼 2,000원으로 미슐랭급 감동을 만나보세요.
+        </p>
+      </div>
     </div>
   </section>
 
   <section class="guide-content">
     <div class="prose">
-      <a href="/" class="back-link">← 메인으로 돌아가기</a>
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/">홈</a>
+        <span class="breadcrumb__sep">/</span>
+        <a href="/#guides">가이드</a>
+        <span class="breadcrumb__sep">/</span>
+        <span>음식</span>
+      </nav>
 
       <h2>꼭 먹어야 할 음식 TOP 7</h2>
 
       <h3>1. 팟타이 (Pad Thai)</h3>
-      <p>
-        태국을 대표하는 볶음 면 요리. 쌀면에 새우, 두부, 숙주, 달걀, 땅콩을 넣고
-        타마린드 소스로 볶아냅니다. 라임을 짜서 먹으면 풍미가 한층 살아납니다.
-        팁 사마이(Thip Samai)는 방콕에서 가장 유명한 팟타이 맛집으로,
-        달걀 부침으로 면을 감싸는 스타일이 특별합니다.
-      </p>
+      <p>태국을 대표하는 볶음 면 요리. 쌀면에 새우, 두부, 숙주, 달걀, 땅콩을 넣고 타마린드 소스로 볶아냅니다. 라임을 짜서 먹으면 풍미가 한층 살아납니다. 팁 사마이(Thip Samai)는 방콕에서 가장 유명한 팟타이 맛집입니다.</p>
 
       <h3>2. 똠얌꿍 (Tom Yum Goong)</h3>
-      <p>
-        태국의 국민 수프. 레몬그라스, 갈랑갈, 카피르 라임 잎으로 향을 내고
-        새우를 넣어 끓인 신맛과 매운맛의 조합이 중독적입니다.
-        '남콘'(걸쭉한 스타일)과 '남싸이'(맑은 스타일)가 있는데,
-        현지인들은 남콘을 더 선호합니다.
-      </p>
+      <p>레몬그라스, 갈랑갈, 카피르 라임 잎으로 향을 내고 새우를 넣어 끓인 신맛과 매운맛의 조합이 중독적입니다. '남콘'(걸쭉한 스타일)을 현지인들이 더 선호합니다.</p>
 
       <h3>3. 쏨땀 (Som Tam)</h3>
-      <p>
-        덜 익은 파파야를 채 썰어 만든 태국식 샐러드.
-        절구에 고추, 마늘, 라임, 피쉬소스, 토마토 등을 넣고 빻아 만듭니다.
-        매운맛을 조절할 수 있으니, 주문할 때 "닛 노이 (조금만)"라고 하면
-        순한 맛으로 만들어줍니다.
-      </p>
+      <p>덜 익은 파파야를 채 썰어 만든 태국식 샐러드. 매운맛을 조절할 수 있으니 "닛 노이 (조금만)"라고 하면 순한 맛으로 만들어줍니다.</p>
 
       <h3>4. 카오 팟 (Khao Pad)</h3>
-      <p>
-        태국식 볶음밥. 달걀, 양파, 토마토를 기본으로 하고
-        새우, 게, 돼지고기 등 다양한 재료를 선택할 수 있습니다.
-        옆에 나오는 라임과 피쉬소스를 곁들여 먹으면 완벽한 맛이 됩니다.
-      </p>
+      <p>태국식 볶음밥. 새우, 게, 돼지고기 등 다양한 재료를 선택할 수 있습니다. 라임과 피쉬소스를 곁들여 먹으면 완벽합니다.</p>
 
-      <h3>5. 망고 스티키 라이스 (Mango Sticky Rice)</h3>
-      <p>
-        방콕 디저트의 최강자. 잘 익은 달콤한 망고와 코코넛 밀크를 뿌린
-        찹쌀밥의 조합은 한번 맛보면 매일 찾게 됩니다.
-        특히 4~5월 망고 시즌에는 더욱 달콤한 망고를 즐길 수 있습니다.
-      </p>
+      <h3>5. 망고 스티키 라이스</h3>
+      <p>방콕 디저트의 최강자. 잘 익은 달콤한 망고와 코코넛 밀크를 뿌린 찹쌀밥. 4~5월 망고 시즌에는 더욱 달콤합니다.</p>
 
       <h3>6. 그린 커리 (Gaeng Keow Wan)</h3>
-      <p>
-        초록 고추 페이스트를 베이스로 한 커리로, 코코넛 밀크의 고소함과
-        태국 바질의 향이 조화롭습니다. 밥과 함께 먹으면 최고의 한 끼가 됩니다.
-        현지 식당에서 40~60바트(약 1,500~2,300원)에 맛볼 수 있습니다.
-      </p>
+      <p>코코넛 밀크의 고소함과 태국 바질의 향이 조화로운 커리. 현지 식당에서 40~60바트(약 1,500~2,300원).</p>
 
       <h3>7. 카오만가이 (Khao Man Gai)</h3>
-      <p>
-        태국식 하이난 치킨 라이스. 닭 육수로 지은 밥 위에 부드러운 닭고기를 올리고
-        특제 소스를 곁들여 먹습니다. 단순하지만 깊은 맛이 매력적입니다.
-        빠름러(Pratunam) 지역의 노점들이 유명합니다.
-      </p>
+      <p>태국식 하이난 치킨 라이스. 닭 육수로 지은 밥 위에 부드러운 닭고기. 빠름러(Pratunam) 지역이 유명합니다.</p>
 
       <div class="info-box">
         <p class="info-box__title">🍽️ 맛집 거리 추천</p>
         <p>
-          <strong>야와랏 (차이나타운):</strong> 해산물 요리와 중식 퓨전 음식의 성지<br />
+          <strong>야와랏 (차이나타운):</strong> 해산물과 중식 퓨전의 성지<br />
           <strong>카오산 로드:</strong> 배낭여행자 거리, 다양한 길거리 음식<br />
-          <strong>쑤쿰빗 소이 38:</strong> 현지인 야시장, 매일 저녁 노점이 열림<br />
-          <strong>방람푸:</strong> 왕궁 근처, 전통 태국 음식을 합리적 가격에
+          <strong>조드 페어(Jodd Fairs):</strong> 로컬 감성의 트렌디 야시장<br />
+          <strong>방람푸:</strong> 왕궁 근처, 전통 태국 음식
         </p>
       </div>
 
@@ -91,16 +71,16 @@ import Footer from '../../components/Footer.astro';
         <li><strong>현지인이 많은 곳</strong>에서 드세요 — 회전율이 높아 신선합니다</li>
         <li><strong>불 앞에서 바로 조리</strong>하는 음식을 선택하세요</li>
         <li>얼음이 걱정된다면 <strong>공장제 얼음</strong>(원통형)인지 확인하세요</li>
-        <li>처음엔 매운맛을 <strong>"마이 펫" (안 맵게)</strong>로 주문하세요</li>
-        <li>항상 <strong>병에 든 물</strong>을 마시세요 (편의점에서 7~15바트)</li>
+        <li>처음엔 <strong>"마이 펫" (안 맵게)</strong>로 주문하세요</li>
+        <li>항상 <strong>병에 든 물</strong>을 마시세요</li>
       </ul>
 
       <blockquote>
-        "방콕에서 가장 맛있는 음식은 가장 허름한 노점에서 나옵니다.
-        줄이 길게 늘어선 곳을 찾으세요. 그곳이 맛집입니다."
+        "방콕에서 가장 맛있는 음식은 가장 허름한 노점에서 나옵니다. 줄이 길게 늘어선 곳을 찾으세요."
       </blockquote>
     </div>
   </section>
 
   <Footer />
+  <BackToTop />
 </Layout>
